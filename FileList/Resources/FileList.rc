@@ -1,0 +1,31 @@
+#include <windows.h>
+
+#define IDD_FILELIST  101
+#define IDC_LISTBOX   1001
+#define IDC_CLOSE     1002
+#define IDC_TITLE     1003
+
+IDD_FILELIST DIALOG DISCARDABLE 0, 0, 105, 200
+STYLE WS_CHILD | WS_CLIPCHILDREN
+FONT 8, "MS Shell Dlg"
+BEGIN
+    PUSHBUTTON  "X", IDC_CLOSE, 2, 2, 11, 11
+    LTEXT       "Open Files", IDC_TITLE, 16, 4, 75, 9
+    LISTBOX     IDC_LISTBOX, 0, 15, 105, 185, LBS_NOTIFY | LBS_NOINTEGRALHEIGHT | LBS_HASSTRINGS | WS_VSCROLL | WS_TABSTOP
+END
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "FileList plugin for AkelPad"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

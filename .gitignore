@@ -1,0 +1,9 @@
+*.obj
+*.res
+*.lib
+*.exp
+*.dll
+*.pdb
+*.ncb
+*.suo
+*.user

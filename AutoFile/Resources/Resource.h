@@ -1,0 +1,5 @@
+#define IDI_ICON_PLUGIN  100
+#define IDD_SETTINGS     101
+#define IDC_FOLDER_PATH  1001
+#define IDC_BROWSE       1002
+#define IDC_EXTENSION    1003
